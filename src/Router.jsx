@@ -2,11 +2,11 @@ import { Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 
-import Inicio from "./pages/Inicio";
-import Inventario from "./pages/Inventario";
-import Favoritos from "./pages/Favoritos";
-import Contacto from "./pages/Contacto";
-import Producto from "./pages/Producto";
+import Home from "./pages/Home";
+import Inventory from "./pages/Inventory";
+import Favorites from "./pages/Favorites";
+import Contact from "./pages/Contact";
+import Product from "./pages/Product";
 
 function Router() {
   return (
@@ -14,26 +14,26 @@ function Router() {
       <Navbar />
 
       <Routes>
-        <Route path="/" element={<Inicio />} />
+        <Route path="/" element={<Home />} />
 
         <Route
-          path="/Inventario"
-          element={<Inventario />}
+          path="/inventory"
+          element={<Inventory />}
         />
 
         <Route
-          path="/Favoritos"
-          element={<Favoritos />}
+          path="/favorites"
+          element={<Favorites />}
         />
 
         <Route
-          path="/Contacto"
-          element={<Contacto />}
+          path="/contact"
+          element={<Contact />}
         />
 
         <Route
-          path="/Producto/:id"
-          element={<Producto />}
+          path="/product/:id"
+          element={<Product />}
         />
       </Routes>
     </>
