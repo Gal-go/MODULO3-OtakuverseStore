@@ -1,6 +1,15 @@
 import { Link } from "react-router-dom";
+import { useContext, } from "react";
+import { FavoritesContext, } from "../context/FavoritesContext";
 
 function ProductCard({ product }) {
+  const { addFavorite, favorites } = useContext(FavoritesContext);
+
+  const isFavorite =
+    favorites.some(
+      fav => fav.id === product.id
+    );
+
   return (
     <article className="card">
       <img
@@ -24,6 +33,17 @@ function ProductCard({ product }) {
         <Link to={`/product/${product.id}`}>
           <button>Ver Detalle</button>
         </Link>
+
+        <button
+          disabled={isFavorite}
+          onClick={() =>
+            addFavorite(product)
+          }
+        >
+          {isFavorite
+            ? "❤️ En Favoritos"
+            : "🤍 Favorito"}
+        </button>
       </div>
     </article>
   );

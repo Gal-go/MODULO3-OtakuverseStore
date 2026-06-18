@@ -9,28 +9,6 @@ function Navbar() {
         </Link>
       </div>
 
-      <div className="nav-links">
-        <Link to="/inventory">
-          Figuras
-        </Link>
-
-        <Link to="/inventory">
-          Model Kits
-        </Link>
-
-        <Link to="/inventory">
-          Peluches
-        </Link>
-
-        <Link to="/inventory">
-          Coleccionables
-        </Link>
-
-        <Link to="/inventory">
-          Ofertas
-        </Link>
-      </div>
-
       <div className="nav-actions">
         <Link to="/favorites">
           ❤️ Favoritos

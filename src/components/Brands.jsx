@@ -1,10 +1,17 @@
 function Brands() {
   const brands = [
-    "BANDAI",
-    "BANPRESTO",
-    "GOOD SMILE",
-    "FUNKO",
-    "KOTOBUKIYA",
+    {
+      name: "Banpresto",
+      image: "src/public/images/brands/banpresto.webp",
+    },
+    {
+      name: "Funko",
+      image: "src/public/images/brands/funko.webp",
+    },
+    {
+      name: "Nintendo",
+      image: "src/public/images/brands/Nintendo.png",
+    },
   ];
 
   return (
@@ -14,10 +21,11 @@ function Brands() {
       <div className="brands-grid">
         {brands.map((brand) => (
           <div
-            key={brand}
+            key={brand.name}
             className="brand-card"
           >
-            {brand}
+            <img src={brand.image} alt={brand.name} />
+            <h3>{brand.name}</h3>
           </div>
         ))}
       </div>

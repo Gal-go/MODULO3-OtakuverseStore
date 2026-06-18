@@ -10,24 +10,28 @@ function Home() {
   return (
     <>
       <Welcome />
-      
+
       <ShopByCategory />
 
       <Brands />
 
       <Franchises />
 
-      <section className="catalog">
+      <section className="featured-products">
+
         <h2>
-          Featured Products
+          PRODUCTOS DESTACADOS
         </h2>
 
-        {products.map((product) => (
-          <ProductCard
-            key={product.id}
-            product={product}
-          />
-        ))}
+        <div className="catalog">
+          {products.map((product) => (
+            <ProductCard
+              key={product.id}
+              product={product}
+            />
+          ))}
+        </div>
+
       </section>
 
       <About />

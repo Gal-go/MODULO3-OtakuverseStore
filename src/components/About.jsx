@@ -2,7 +2,11 @@ function About() {
   return (
     <section className="about">
       <div className="about-container">
-        <h2>Bienvenido a OtakuVerse</h2>
+        <h2>Tienda otaku con envío a todo el país</h2>
+
+        <div className="about-badge">
+          OTAKUVERSE CENTRAL HUB
+        </div>
 
         <p>
           Tu destino para el anime,

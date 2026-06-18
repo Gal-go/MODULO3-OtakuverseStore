@@ -4,7 +4,7 @@ const products = [
     name: "Master Sword",
     category: "Arma Legendaria",
     price: 1200,
-    image: "src/public/images/master-sword.png",
+    image: "src/public/images/products/master-sword.png",
   },
 
   {
@@ -12,7 +12,7 @@ const products = [
     name: "Dragon Balls",
     category: "Artefacto Mítico",
     price: 3500,
-    image: "src/public/images/dragon-balls.jpg",
+    image: "src/public/images/products/dragon-balls.jpg",
   },
 
   {
@@ -20,7 +20,7 @@ const products = [
     name: "Pokédex",
     category: "Tecnología",
     price: 900,
-    image: "src/public/images/pokedex.webp",
+    image: "src/public/images/products/pokedex.webp",
   },
 
   {
@@ -28,7 +28,7 @@ const products = [
     name: "Death Note",
     category: "Objeto Prohibido",
     price: 1800,
-    image: "src/public/images/death-note.jpg",
+    image: "src/public/images/products/death-note.jpg",
   },
 
   {
@@ -36,7 +36,7 @@ const products = [
     name: "Portal Gun",
     category: "Tecnología Interdimensional",
     price: 4200,
-    image: "src/public/images/portal-gun.jpg",
+    image: "src/public/images/products/portal-gun.jpg",
   },
 
   {
@@ -44,7 +44,7 @@ const products = [
     name: "Omnitrix",
     category: "Tecnología Alienígena",
     price: 2900,
-    image: "src/public/images/omnitrix.jpg",
+    image: "src/public/images/products/omnitrix.jpg",
   },
 ];
 

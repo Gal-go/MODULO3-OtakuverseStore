@@ -1,26 +1,45 @@
 function Franchises() {
   const franchises = [
-    "NARUTO",
-    "DRAGON BALL",
-    "ONE PIECE",
-    "POKÉMON",
-    "BLEACH",
-    "ATTACK ON TITAN",
+    {
+      name: "Dragon Ball",
+      image: "src/public/images/franchises/dragon-ball.webp",
+    },
+    {
+      name: "Naruto",
+      image: "src/public/images/franchises/naruto.jpg",
+    },
+    {
+      name: "Pokemon",
+      image: "src/public/images/franchises/pokemon.jpg",
+    },
   ];
 
   return (
     <section className="franchises">
-      <h2>FRANQUICIAS</h2>
+      <h2>FRANQUICIAS POPULARES</h2>
 
       <div className="franchises-grid">
+
         {franchises.map((franchise) => (
+
           <div
-            key={franchise}
+            key={franchise.name}
             className="franchise-card"
           >
-            {franchise}
+
+            <img
+              src={franchise.image}
+              alt={franchise.name}
+            />
+
+            <h3>
+              {franchise.name}
+            </h3>
+
           </div>
+
         ))}
+
       </div>
     </section>
   );
