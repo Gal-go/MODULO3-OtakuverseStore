@@ -1,16 +1,18 @@
+const BASE_URL = import.meta.env.BASE_URL;
+
 function Franchises() {
   const franchises = [
     {
       name: "Dragon Ball",
-      image: "src/public/images/franchises/dragon-ball.webp",
+      image: `${BASE_URL}images/franchises/dragon-ball.webp`,
     },
     {
       name: "Naruto",
-      image: "src/public/images/franchises/naruto.jpg",
+      image: `${BASE_URL}images/franchises/naruto.jpg`,
     },
     {
       name: "Pokemon",
-      image: "src/public/images/franchises/pokemon.jpg",
+      image: `${BASE_URL}images/franchises/pokemon.jpg`,
     },
   ];
 

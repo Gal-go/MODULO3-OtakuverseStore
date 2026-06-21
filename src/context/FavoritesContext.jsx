@@ -1,34 +1,18 @@
-import { createContext, useState, } from "react";
+import { createContext } from "react";
+import useFavoritesStore from "../store/useFavoritesStore";
 
-export const FavoritesContext = createContext();
+export const FavoritesContext = createContext({
+    favorites: [],
+    addFavorite: () => { },
+    removeFavorite: () => { },
+});
 
-export function FavoritesProvider({ children, }) {
-    const [favorites, setFavorites] = useState([]);
-
-    const addFavorite = (product) => {
-        const exists = favorites.some(
-            (fav) => fav.id === product.id
-        );
-
-        if (!exists) {
-            setFavorites([...favorites, product]);
-        }
-    };
-
-    const removeFavorite = (id) => {
-        setFavorites(
-            favorites.filter(
-                (product) => product.id !== id
-            )
-        );
-    };
+export function FavoritesProvider({ children }) {
+    const { favorites, addFavorite, removeFavorite } = useFavoritesStore();
 
     return (
         <FavoritesContext.Provider
-            value={{
-                favorites,
-                addFavorite,
-            }}
+            value={{ favorites, addFavorite, removeFavorite }}
         >
             {children}
         </FavoritesContext.Provider>

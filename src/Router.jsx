@@ -7,6 +7,7 @@ import Inventory from "./pages/Inventory";
 import Favorites from "./pages/Favorites";
 import Contact from "./pages/Contact";
 import Product from "./pages/Product";
+import NotFound from "./pages/NotFound";
 
 function Router() {
   return (
@@ -14,7 +15,11 @@ function Router() {
       <Navbar />
 
       <Routes>
-        <Route path="/" element={<Home />} />
+
+        <Route
+          path="/"
+          element={<Home />}
+        />
 
         <Route
           path="/inventory"
@@ -35,6 +40,12 @@ function Router() {
           path="/product/:id"
           element={<Product />}
         />
+
+        <Route
+          path="*"
+          element={<NotFound />}
+        />
+
       </Routes>
     </>
   );

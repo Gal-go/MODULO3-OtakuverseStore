@@ -1,16 +1,18 @@
+const BASE_URL = import.meta.env.BASE_URL;
+
 function ShopByCategory() {
   const categories = [
     {
       name: "FIGURAS",
-      image: "src/public/images/categories/figuras.webp",
+      image: `${BASE_URL}images/categories/figuras.webp`,
     },
     {
       name: "PELUCHES",
-      image: "src/public/images/categories/peluches.jpg",
+      image: `${BASE_URL}images/categories/peluches.jpg`,
     },
     {
       name: "OFERTAS",
-      image: "src/public/images/categories/ofertas.webp",
+      image: `${BASE_URL}images/categories/ofertas.webp`,
     },
   ];
 

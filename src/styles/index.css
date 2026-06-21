@@ -268,6 +268,56 @@ section {
   margin-bottom: 0;
 }
 
+.featured-anime {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 24px;
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: 0 auto 40px;
+}
+
+.featured-anime h2 {
+  font-size: 2.5rem;
+  color: #b26cff;
+  margin: 0;
+  text-shadow: 0 0 15px rgba(178, 108, 255, 0.35);
+}
+
+.anime-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  padding: 30px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.12);
+}
+
+.anime-card img {
+  width: 100%;
+  max-width: 320px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.anime-card h3 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+}
+
+.anime-card p {
+  margin: 0;
+  color: #d1d5db;
+  font-size: 1rem;
+}
+
 .card-buttons {
   display: flex;
   gap: 10px;
@@ -371,4 +421,50 @@ section {
   color: #b26cff;
 
   letter-spacing: 3px;
+}
+
+.not-found {
+  min-height: 80vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  gap: 20px;
+}
+
+.not-found h1 {
+  font-size: 8rem;
+
+  color: #b26cff;
+}
+
+.not-found button {
+  margin-top: 20px;
+}
+
+.featured-anime {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 80px 20px;
+}
+
+.featured-anime h2 {
+  font-size: 2.5rem;
+
+  margin-bottom: 40px;
+
+  color: #b26cff;
 }

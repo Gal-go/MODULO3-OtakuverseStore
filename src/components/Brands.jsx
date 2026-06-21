@@ -1,16 +1,18 @@
+const BASE_URL = import.meta.env.BASE_URL;
+
 function Brands() {
   const brands = [
     {
       name: "Banpresto",
-      image: "src/public/images/brands/banpresto.webp",
+      image: `${BASE_URL}images/brands/banpresto.webp`,
     },
     {
       name: "Funko",
-      image: "src/public/images/brands/funko.webp",
+      image: `${BASE_URL}images/brands/funko.webp`,
     },
     {
       name: "Nintendo",
-      image: "src/public/images/brands/Nintendo.png",
+      image: `${BASE_URL}images/brands/Nintendo.png`,
     },
   ];
 
