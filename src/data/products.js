@@ -4,49 +4,50 @@ const products = [
   {
     id: 1,
     name: "Master Sword",
-    category: "Arma Legendaria",
     price: 1200,
     image: `${BASE_URL}images/products/master-sword.png`,
+    category: "videojuegos"
   },
 
   {
     id: 2,
     name: "Dragon Balls",
-    category: "Artefacto Mítico",
     price: 3500,
     image: `${BASE_URL}images/products/dragon-balls.jpg`,
+    category: "anime"
+
   },
 
   {
     id: 3,
     name: "Pokédex",
-    category: "Tecnología",
     price: 900,
     image: `${BASE_URL}images/products/pokedex.webp`,
+    category: "anime"
   },
 
   {
     id: 4,
     name: "Death Note",
-    category: "Objeto Prohibido",
     price: 1800,
     image: `${BASE_URL}images/products/death-note.jpg`,
+    category: "anime"
   },
 
   {
     id: 5,
     name: "Portal Gun",
-    category: "Tecnología Interdimensional",
     price: 4200,
     image: `${BASE_URL}images/products/portal-gun.jpg`,
+    category: "videojuegos"
   },
 
   {
     id: 6,
     name: "Omnitrix",
-    category: "Tecnología Alienígena",
     price: 2900,
     image: `${BASE_URL}images/products/omnitrix.jpg`,
+    category: "modelkits"
   },
 ];
 
