@@ -1,12 +1,13 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 
 function useSearch() {
-  const [search, setSearch] = useState("");
+    const [search, setSearch] =
+        useState("");
 
-  return {
-    search,
-    setSearch,
-  };
+    return {
+        search,
+        setSearch,
+    };
 }
 
 export default useSearch;

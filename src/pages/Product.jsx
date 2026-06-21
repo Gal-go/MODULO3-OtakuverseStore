@@ -1,4 +1,4 @@
-﻿import { useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import products from "../data/products";
 
 function Product() {
@@ -14,16 +14,25 @@ function Product() {
 
   return (
     <div className="product-detail">
-      <img src={product.image} alt={product.name} />
+
+      <img
+        src={product.image}
+        alt={product.name}
+      />
+
       <div>
         <h1>{product.name}</h1>
+
         <h3>{product.category}</h3>
+
         <p>
           Este artefacto pertenece a una de las
           colecciones más buscadas de OtakuVerse.
         </p>
+
         <h2>${product.price}</h2>
       </div>
+
     </div>
   );
 }
